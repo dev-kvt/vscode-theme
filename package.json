@@ -1,0 +1,21 @@
+{
+  "name": "potato-theme",
+  "displayName": "PotatoTheme",
+  "description": "a simple vs-code theme built for simplicity and easy workflow ",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Potato",
+        "uiTheme": "vs",
+        "path": "./themes/Potato-color-theme.json"
+      }
+    ]
+  }
+}
